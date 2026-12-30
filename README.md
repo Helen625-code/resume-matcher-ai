@@ -1,9 +1,9 @@
 # resume-matcher-ai
-# Resume Matcher AI
+
 
 A reproducible AI-powered resume matching project.
 
-## Features
+# Features
 
 - 300 synthetic candidates
 - 60 synthetic job postings
